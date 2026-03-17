@@ -1,0 +1,118 @@
+# 🎮 Quiz Interactivo: Inteligencia Artificial y Sociedad
+
+Una experiencia educativa gamificada para aprender sobre **Inteligencia Artificial y su impacto en la sociedad** de forma dinámica, accesible y entretenida.
+
+Este proyecto transforma contenidos académicos en un **juego interactivo web** que puede ejecutarse directamente en cualquier navegador sin necesidad de instalación.
+
+---
+
+# 🚀 Jugar ahora
+
+Haz clic en el enlace para comenzar el juego:
+
+👉 **Jugar al Quiz de IA**
+
+*(Aquí irá el enlace de GitHub Pages cuando el proyecto esté publicado)*
+
+---
+
+# 🧠 Sobre el proyecto
+
+El objetivo de este quiz es facilitar el aprendizaje sobre **Inteligencia Artificial, transformación digital e impacto social de la tecnología** mediante un sistema de preguntas gamificadas.
+
+El juego permite a los usuarios:
+
+* poner a prueba sus conocimientos sobre IA
+* aprender conceptos clave de forma interactiva
+* mejorar su puntuación a través de varios intentos
+* competir en un ranking de resultados
+
+Este enfoque combina **educación + gamificación**, lo que mejora la retención del conocimiento y la motivación de los estudiantes.
+
+---
+
+# 🎯 Contenidos educativos
+
+El quiz está basado en temáticas como:
+
+* Introducción a la Inteligencia Artificial
+* Evolución histórica de la IA
+* Machine Learning y tecnologías clave
+* Transformación digital global
+* Brecha digital y desigualdad tecnológica
+* Aplicaciones de IA en educación, salud y empresas
+* Impacto social de la inteligencia artificial
+* Ética y regulación de la IA
+
+Estos temas ayudan a comprender cómo la IA está transformando distintos sectores de la sociedad.
+
+---
+
+# 🕹️ Mecánicas del juego
+
+El juego incluye varias características que hacen la experiencia más atractiva:
+
+* ⏱️ temporizador por pregunta
+* 🧠 preguntas de opción múltiple
+* ⭐ sistema de puntuación
+* 🪙 recompensas en monedas
+* 📊 barra de progreso
+* 🏆 ranking local de jugadores
+* 🔁 opción de volver a jugar
+
+El sistema está diseñado para fomentar el **aprendizaje activo mediante juego**.
+
+---
+
+# 💻 Tecnologías utilizadas
+
+El proyecto fue desarrollado utilizando tecnologías web básicas:
+
+* **HTML** para la estructura del juego
+* **CSS** para el diseño visual
+* **JavaScript** para la lógica interactiva
+
+El juego funciona completamente **offline** y no requiere dependencias externas.
+
+---
+
+# 📦 Cómo ejecutar el proyecto
+
+1. Descargar el archivo del proyecto
+2. Abrir el archivo `.html` en cualquier navegador
+3. Comenzar a jugar
+
+No se necesita instalar software adicional.
+
+---
+
+# 🌍 Compartir el juego
+
+Este proyecto puede publicarse fácilmente en internet mediante **GitHub Pages**, lo que permite que cualquier persona pueda jugar directamente desde un enlace web.
+
+Esto lo convierte en una herramienta útil para:
+
+* estudiantes
+* docentes
+* divulgadores tecnológicos
+* proyectos educativos sobre IA
+
+---
+
+# 👩‍💻 Autora
+
+**Paula Mancini**
+
+Estudiante de Inteligencia Artificial aplicada, interesada en la divulgación tecnológica, la educación digital y el uso de herramientas innovadoras para acercar la IA a más personas.
+
+Este proyecto forma parte de un proceso de aprendizaje enfocado en **explorar cómo la tecnología puede utilizarse para enseñar, comunicar y democratizar el conocimiento**.
+
+---
+
+# 🌟 Invitación
+
+Te invito a probar el juego y descubrir cuánto sabes sobre Inteligencia Artificial.
+
+Juega, aprende y comparte tu puntuación.
+
+La educación tecnológica también puede ser divertida.
